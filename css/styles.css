@@ -1,0 +1,41 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 360px);
+  gap: 16px;
+  list-style: none;
+  max-width: 1112px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+.gallery-item {
+  overflow: hidden;
+  
+}
+
+.gallery-link {
+  display: block;
+}
+
+.gallery-image {
+  display: block;
+  width: 360px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.lightbox-image {
+  max-width: 90vw;
+  max-height: 90vh;
+  display: block;
+}
